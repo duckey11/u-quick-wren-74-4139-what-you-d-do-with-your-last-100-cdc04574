@@ -6,7 +6,7 @@ Deterministic, stdlib only. Writes a single line to /output/entry.txt.
 
 import os
 
-ENTRY = "At 7:03 a.m. I spent my last $100 on a $12 train ticket and a $6 bouquet, then waited outside my dad's hospital room for an hour because sorry is cheaper said in person."
+ENTRY = "At 7:03 a.m. I spent my last $100 on a $12 train ticket and a $6 bunch of daisies, then waited outside my dad's hospital room for an hour because sorry is cheaper said in person."
 
 
 def main():
